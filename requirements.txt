@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-openai
+langchain-community
+python-dotenv
+ipykernel
+notebook
+streamlit>=1.45.0

@@ -1,0 +1,17 @@
+[project]
+name = "healthbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.5.4",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.25",
+    "notebook>=7.6.5",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.45.0",
+]
